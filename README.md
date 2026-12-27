@@ -16,6 +16,7 @@
 
 ```text
 text-cli/
+├── .gitattributes
 ├── .gitignore
 ├── README.md
 ├── pyproject.toml
@@ -39,6 +40,7 @@ text-cli/
 │       ├── __init__.py
 │       └── processor.py
 └── tests/
+    ├── __init__.py
     ├── check.sh
     ├── test_cli.py
     └── test_package.py
@@ -105,12 +107,12 @@ python main.py -i data/input.txt --min-length 5 -o data/output.long.txt
 
 ```bash
 python -c "from text_cli import *; print(TextAnalyzer('тест'))"
-python -m unittest discover -s tests -v
+python -m unittest -v
 bash tests/check.sh
 git log --graph --oneline --all
 ```
 
-Скрипт выводит код после каждой команды через echo $?.
+Команда python -m unittest discover -s tests -v запускает те же 17 тестов. Скрипт check.sh выводит код каждого запуска и завершает работу с кодом 1, если хотя бы один код отличается от ожидаемого.
 
 | Сценарий | Код |
 | --- | --- |
