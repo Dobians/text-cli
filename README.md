@@ -63,9 +63,9 @@ python -m pip install -e .
 ## 6. Примеры запуска
 
 ```bash
-python main.py -i data/input.txt --old питону --new python --prefix "[NOTE] " --min-length 3 -v
-python main.py -i data/input.txt -m analyze -o data/output.analyze.txt
-python main.py -i data/input.txt -m stats -o data/output.stats.txt
+python main.py -i data/input.txt --old python --new python --prefix "[NOTE] " --min-length 3 -v 
+python main.py -i data/input.txt -m analyze -o data/output.analyze.txt 
+python main.py -i data/input.txt -m stats -o data/output.stats.txt 
 python main.py -i data/input.txt --min-length 5 -o data/output.long.txt
 ```
 
