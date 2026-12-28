@@ -53,8 +53,9 @@ text-cli/
 Нужен Python 3.10 или новее. Команды для Git Bash в Windows из папки text-cli.
 
 ```bash
-export PYTHONPATH="$PWD/src"
-python3 -m unittest -v
+py -m venv .venv
+source .venv/Scripts/activate
+python -m pip install -e .
 ```
 
 В Linux и macOS используйте python3 вместо py и source .venv/bin/activate для активации. Для работы программы хватает стандартной библиотеки.
@@ -109,6 +110,9 @@ python -c "from text_cli import *; print(TextAnalyzer('тест'))"
 python -m unittest -v
 bash tests/check.sh
 git log --graph --oneline --all
+
+export PYTHONPATH="$PWD/src"
+python3 -m unittest -v
 ```
 
 Команда python -m unittest discover -s tests -v запускает те же 17 тестов. Скрипт check.sh выводит код каждого запуска и завершает работу с кодом 1, если хотя бы один код отличается от ожидаемого.
