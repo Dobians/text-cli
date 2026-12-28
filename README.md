@@ -53,9 +53,8 @@ text-cli/
 Нужен Python 3.10 или новее. Команды для Git Bash в Windows из папки text-cli.
 
 ```bash
-py -m venv .venv
-source .venv/Scripts/activate
-python -m pip install -e .
+export PYTHONPATH="$PWD/src"
+python3 -m unittest -v
 ```
 
 В Linux и macOS используйте python3 вместо py и source .venv/bin/activate для активации. Для работы программы хватает стандартной библиотеки.
